@@ -1,0 +1,314 @@
+/* Availability Page Styles */
+
+.availability-main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 80px;
+    padding-top: 160px;
+}
+
+.availability-container {
+    width: 100%;
+    max-width: 1100px;
+    display: grid;
+    gap: 48px;
+}
+
+/* Availability Header */
+.availability-header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 28px;
+    backdrop-filter: blur(18px);
+    color: white;
+    text-align: center;
+}
+
+.availability-header h2 {
+    font-size: 2.8rem;
+    letter-spacing: 0.7px;
+    margin: 0;
+}
+
+.availability-header p {
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.7;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Availability Grid */
+.availability-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.availability-card {
+    padding: 32px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    backdrop-filter: blur(18px);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.availability-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transform: translateY(-4px);
+}
+
+.availability-card h3 {
+    font-size: 1.6rem;
+    margin: 0 0 24px 0;
+    letter-spacing: 0.3px;
+}
+
+/* Status Badge */
+.availability-status {
+    grid-column: 1;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 16px;
+    letter-spacing: 0.3px;
+}
+
+.status-badge.available {
+    background: rgba(168, 230, 207, 0.2);
+    border: 1px solid rgba(168, 230, 207, 0.5);
+    color: rgba(168, 230, 207, 1);
+}
+
+.availability-status p {
+    color: rgba(255, 255, 255, 0.8);
+    margin: 16px 0 12px 0;
+    line-height: 1.6;
+}
+
+.status-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.status-list li {
+    padding-left: 24px;
+    position: relative;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.95rem;
+}
+
+.status-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: rgba(168, 230, 207, 0.9);
+    font-weight: bold;
+}
+
+/* Hours Grid */
+.hours-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.hour-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.day {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+.time {
+    color: rgba(168, 230, 207, 0.9);
+    font-weight: 600;
+}
+
+.timezone {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Preferences */
+.preferences {
+    display: grid;
+    gap: 16px;
+}
+
+.preference-item {
+    display: grid;
+    gap: 8px;
+}
+
+.pref-label {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+}
+
+.pref-bar {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.pref-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #a8e6cf 0%, #56ab91 100%);
+    border-radius: 3px;
+}
+
+/* Rate Information */
+.rate-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.rate-item {
+    padding: 16px;
+    background: rgba(255, 255, 255, 0.04);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.rate-label {
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.rate-value {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: rgba(168, 230, 207, 0.95);
+}
+
+/* Availability CTA */
+.availability-cta {
+    display: flex;
+    justify-content: center;
+    padding-top: 32px;
+}
+
+.availability-back-button {
+    display: inline-block;
+    padding: 16px 40px;
+    background: linear-gradient(135deg, #a8e6cf 0%, #56ab91 100%);
+    border: none;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 28px rgba(168, 230, 207, 0.3);
+    text-transform: uppercase;
+}
+
+.availability-back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 36px rgba(168, 230, 207, 0.4);
+}
+
+/* Responsive */
+@media screen and (max-width: 1000px) {
+    .availability-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .availability-status {
+        grid-column: 1;
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .availability-header h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .availability-main {
+        padding-top: 160px;
+        padding-bottom: 40px;
+    }
+
+    .availability-container {
+        gap: 32px;
+    }
+
+    .availability-header {
+        padding: 28px 24px;
+    }
+
+    .availability-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .availability-header p {
+        font-size: 1rem;
+    }
+
+    .availability-card {
+        padding: 24px;
+    }
+
+    .availability-card h3 {
+        font-size: 1.3rem;
+        margin-bottom: 16px;
+    }
+
+    .hours-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rate-info {
+        grid-template-columns: 1fr;
+    }
+
+    .rate-item {
+        padding: 12px;
+    }
+
+    .rate-label {
+        font-size: 0.85rem;
+    }
+
+    .rate-value {
+        font-size: 1rem;
+    }
+}

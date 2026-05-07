@@ -1,0 +1,187 @@
+/* Certifications Page Styles */
+
+.certifications-main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px 80px;
+    padding-top: 160px;
+}
+
+.certifications-container {
+    width: 100%;
+    max-width: 1200px;
+    display: grid;
+    gap: 48px;
+}
+
+/* Certifications Header */
+.certifications-header {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 28px;
+    backdrop-filter: blur(18px);
+    color: white;
+    text-align: center;
+}
+
+.certifications-header h2 {
+    font-size: 2.8rem;
+    letter-spacing: 0.7px;
+    margin: 0;
+}
+
+.certifications-header p {
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.7;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Certifications Grid */
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.certification-card {
+    padding: 32px 28px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    backdrop-filter: blur(18px);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.certification-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+.cert-icon {
+    font-size: 3.2rem;
+}
+
+.certification-card h3 {
+    font-size: 1.3rem;
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+
+.cert-issuer {
+    font-size: 0.95rem;
+    color: rgba(168, 230, 207, 0.9);
+    margin: 0;
+    font-weight: 500;
+}
+
+.cert-date {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+    font-style: italic;
+}
+
+.cert-description {
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Certifications CTA */
+.certifications-cta {
+    display: flex;
+    justify-content: center;
+    padding-top: 32px;
+}
+
+.certifications-back-button {
+    display: inline-block;
+    padding: 16px 40px;
+    background: linear-gradient(135deg, #a8e6cf 0%, #56ab91 100%);
+    border: none;
+    border-radius: 14px;
+    color: white;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 28px rgba(168, 230, 207, 0.3);
+    text-transform: uppercase;
+}
+
+.certifications-back-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 36px rgba(168, 230, 207, 0.4);
+}
+
+/* Responsive */
+@media screen and (max-width: 1100px) {
+    .certifications-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .certifications-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .certifications-header h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .certifications-main {
+        padding-top: 160px;
+        padding-bottom: 40px;
+    }
+
+    .certifications-container {
+        gap: 32px;
+    }
+
+    .certifications-header {
+        padding: 28px 24px;
+    }
+
+    .certifications-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .certifications-header p {
+        font-size: 1rem;
+    }
+
+    .certification-card {
+        padding: 24px 20px;
+    }
+
+    .cert-icon {
+        font-size: 2.8rem;
+    }
+
+    .certification-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .cert-description {
+        font-size: 0.85rem;
+    }
+}

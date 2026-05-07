@@ -1,0 +1,99 @@
+
+.header {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1200px;
+    padding: 20px 40px;
+    background: rgba(255, 255, 255, 0.048);
+    border: 1px solid rgba(39, 39, 46);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: rgb(39, 39, 46);
+    z-index: 9999;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.header div:last-child {
+    display: flex;
+    gap: 30px;
+}
+
+.header a {
+    color: white;
+    text-indent: 10px   ;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 300;
+    transition: 0.3s ease;
+    position: relative;
+}
+
+
+.header a:hover::after {
+    width: 100%;
+}
+
+
+
+.header-nav {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+    padding-top: 120px;
+    background: url('../image/Untitled\ design\ \(1\).png') no-repeat center center fixed;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+
+
+@media screen and (max-width: 800px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        gap: 14px;
+        padding: 20px 22px;
+    }
+
+    .header div:last-child {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .header a {
+        font-size: 0.95rem;
+    }
+
+    .header h1 {
+        text-align: center;
+    }
+}
